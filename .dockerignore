@@ -1,0 +1,36 @@
+# Version control
+.git
+.gitignore
+
+# Secrets
+*.json
+*.pem
+*.key
+*.p12
+*.crt
+.env
+.env.*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+env/
+venv/
+ENV/
+
+# Test / coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor / IDE
+.vscode/
+.history/
+
+# Local build helper (Cloud Build handles builds)
+doc.bat
+
+# Docs / readme are not needed in the image
+README.md

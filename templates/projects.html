@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <section id="projects" class="bg-gray-50 py-16">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Mijn Projecten</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white shadow rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4">HTML/CSS to Image API</h3>
+                    <p class="text-gray-600">Een krachtige tool om HTML/CSS eenvoudig om te zetten naar een afbeelding.</p>
+                    <a href="#" class="text-blue-500 hover:underline mt-4 block">Meer informatie</a>
+                </div>
+                <div class="bg-white shadow rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4">Fake Chat Generator</h3>
+                    <p class="text-gray-600">Maak realistische chatmockups met verschillende stijlen.</p>
+                    <a href="#" class="text-blue-500 hover:underline mt-4 block">Meer informatie</a>
+                </div>
+                <div class="bg-white shadow rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4">Autoniche Platform</h3>
+                    <p class="text-gray-600">Een alles-in-één tool voor betalingen, hosting en automatisering.</p>
+                    <a href="#" class="text-blue-500 hover:underline mt-4 block">Meer informatie</a>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
